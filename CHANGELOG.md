@@ -2,6 +2,9 @@
 
 Les fichiers de l'espace évoluent sans casser ce qui existe : un document déjà importé garde son fonctionnement.
 
+## 2026-12-02 (espace relié d'emblée)
+- Fichiers `.grist` : `Satisfaction.Offre_fiche` relie la prestation choisie dans le formulaire à sa ligne de l'offre de service.
+
 ## 2026-11-28 (noms des éditeurs)
 - Les pages de réglage s'appellent désormais « Éditeur des indicateurs », « Éditeur des ressources », « Éditeur de l'offre de service », « Éditeur du questionnaire » (au lieu de « Régler … » et « Concevoir le questionnaire »), et chaque vue de configuration a pour titre « Éditeur du widget ». Fichiers .grist (vide et exemple) et README mis à jour ; aucune table ni aucun réglage ne change.
 

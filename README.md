@@ -46,6 +46,10 @@ Les widgets sont chargés depuis leur **adresse stable** (`…/v1/`) : une évol
 
 Les réglages sont enregistrés dans le document. Ils partagent les mêmes réglages d'en-tête et de pied de page.
 
+## Relié d'emblée
+
+Chaque réponse au questionnaire de satisfaction est reliée à la prestation de l'offre de service (`Satisfaction.Offre_fiche`), en plus du contact (`Satisfaction.Contact`). L'offre choisie dans le formulaire reste une liste, pour le formulaire public.
+
 ## Données et droits d'accès
 
 L'espace n'installe que les **règles d'accès de l'annuaire** : rôle *gestionnaire de l'annuaire* (fiches modifiables sans être propriétaire) et aucune personne visible d'un visiteur anonyme, même si le document est public. Les autres tables (sollicitations, satisfaction) restent accessibles à toute personne invitée. Les fiches contact contiennent des données personnelles : n'invitez que les personnes qui assurent le suivi, et adaptez au besoin les *Permissions avancées*.
