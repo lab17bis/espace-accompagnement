@@ -2,6 +2,10 @@
 
 Les fichiers de l'espace évoluent sans casser ce qui existe : un document déjà importé garde son fonctionnement.
 
+## 2026-12-03 (statistiques de visite)
+- Les widgets de l'espace ont un onglet *Statistiques* : visites des pages du document, sans rien qui identifie une personne.
+- Les fichiers `.grist` ne changent pas : les nouveautés viennent des widgets.
+
 ## 2026-12-02 (espace relié d'emblée)
 - Fichiers `.grist` : `Satisfaction.Offre_fiche` relie la prestation choisie dans le formulaire à sa ligne de l'offre de service.
 

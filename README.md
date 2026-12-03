@@ -50,6 +50,10 @@ Les réglages sont enregistrés dans le document. Ils partagent les mêmes régl
 
 Chaque réponse au questionnaire de satisfaction est reliée à la prestation de l'offre de service (`Satisfaction.Offre_fiche`), en plus du contact (`Satisfaction.Contact`). L'offre choisie dans le formulaire reste une liste, pour le formulaire public.
 
+## Statistiques de visite
+
+Chaque widget a un onglet *Statistiques* : les visites des pages du document (pages publiques et vues dans Grist) par jour, par heure et par page. Une mise en route d'un clic par document, puis un lien à coller ; rien qui identifie une personne. Le détail est dans le README de chaque widget.
+
 ## Données et droits d'accès
 
 L'espace n'installe que les **règles d'accès de l'annuaire** : rôle *gestionnaire de l'annuaire* (fiches modifiables sans être propriétaire) et aucune personne visible d'un visiteur anonyme, même si le document est public. Les autres tables (sollicitations, satisfaction) restent accessibles à toute personne invitée. Les fiches contact contiennent des données personnelles : n'invitez que les personnes qui assurent le suivi, et adaptez au besoin les *Permissions avancées*.
